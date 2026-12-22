@@ -45,35 +45,55 @@ I work primarily with the MERN stack, building applications that combine respons
 
 ---
 
+
 ## Tech Stack
 
 ### Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css" alt="JavaScript, TypeScript, Python, HTML and CSS"/>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=js" width="45"><br>JavaScript</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=ts" width="45"><br>TypeScript</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=python" width="45"><br>Python</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=html" width="45"><br>HTML5</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=css" width="45"><br>CSS3</td>
+</tr>
+</table>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind" alt="React and Tailwind CSS"/>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=react" width="45"><br>React</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="45"><br>Tailwind CSS</td>
+</tr>
+</table>
 
 ### Backend & Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express and MongoDB"/>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="45"><br>Node.js</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=express" width="45"><br>Express.js</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="45"><br>MongoDB</td>
+</tr>
+</table>
 
 ### Tools & Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker" alt="Git, GitHub, Postman and Docker"/>
-</p>
+<table>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=git" width="45"><br>Git</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=github" width="45"><br>GitHub</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=postman" width="45"><br>Postman</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=docker" width="45"><br>Docker</td>
+</tr>
+</table>
 
 ### Additional Technologies
 
 `Mongoose` · `REST APIs` · `JWT` · `bcrypt` · `Zod` · `Jest` · `Supertest`
+
 
 ---
 
